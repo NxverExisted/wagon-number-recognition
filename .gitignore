@@ -26,3 +26,12 @@ Thumbs.db
 # Temporary test files
 ocr_crop.jpg
 yolo11n-seg.pt
+# Evaluation dataset and generated files
+evaluation/images/
+evaluation/predictions/
+evaluation/yolo_test/
+evaluation/labelstudio_export.zip
+
+# Temporary files
+cpython
+structure.txt
