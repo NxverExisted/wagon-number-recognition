@@ -56,6 +56,14 @@
 | mAP50-95 | 85.74% |
 
 Основными для проекта являются метрики сегментации (Mask), поскольку модель решает задачу выделения номерной области, а не только определения её положения.
+### Повторная оценка модели
+
+Для повторного проведения оценки необходимо подготовить независимый тестовый набор данных в соответствии со структурой, указанной в `evaluation/data.yaml`.
+
+Запуск оценки:
+
+```powershell
+py -3.12 scripts/evaluate.py
 
 Подробности эксперимента и результаты находятся в файле [docs/evaluation.md](docs/evaluation.md).
 
@@ -72,7 +80,8 @@ wagon_dataset/
 │   └── yolo11n-seg.pt
 ├── scripts/
 │   ├── convert_evaluation_to_yolo.py
-│   └── predict_test.py
+│   ├── predict_test.py
+│   └── evaluate.py
 ├── docs/
 │   └── evaluation.md
 ├── evaluation/

@@ -1,8 +1,9 @@
 
-path: .
-train: images
-val: images
-test: images
+path: evaluation
+train: yolo_test/images
+val: yolo_test/images
+test: yolo_test/images
 
 names:
   0: wagon_number
+
