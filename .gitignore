@@ -34,3 +34,30 @@ evaluation/labelstudio_export.zip
 # Temporary files
 cpython
 structure.txt
+
+# Ignore all image files by default
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[bB][mM][pP]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[aA][vV][iI][fF]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+
+# Keep only 10 prediction examples
+!/evaluation/
+!/evaluation/predictions/
+!/evaluation/predictions/50465624.jpg
+!/evaluation/predictions/50741156.jpg
+!/evaluation/predictions/50788462.JPG
+!/evaluation/predictions/51077477.JPG
+!/evaluation/predictions/51145423.jpg
+!/evaluation/predictions/51181170.jpg
+!/evaluation/predictions/51344158.jpg
+!/evaluation/predictions/51366201.jpg
+!/evaluation/predictions/51847226.jpg
+!/evaluation/predictions/52006137.jpg
